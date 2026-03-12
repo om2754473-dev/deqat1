@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دقة التخطيط للمقاولات</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar navbar-expand-lg bg-white py-3">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <div class="d-flex align-items-center">
+                        <img src="./Assets/logo1.png" alt="دقة التخطيط" class="logo-img ms-2" loading="lazy">
+                        <div class="logo-text">
+                            <div class="main-title">دقة التخطيط</div>
+                            <div class="sub-title">للمقاولات العامة</div>
+                        </div>
+                    </div>
+                </a>
+                
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a href="#" class="nav-link active">الرئيسية</a></li>
+                        <li class="nav-item"><a href="aboutUs.html" class="nav-link">من نحن</a></li>
+                        <li class="nav-item"><a href="Services.html" class="nav-link">خداماتنا</a></li>
+                        <li class="nav-item"><a href="Projects.html" class="nav-link">أعمالنا</a></li>
+                        <li class="nav-item"><a href="Certificates.html" class="nav-link">الشهادات</a></li>
+                        <li class="nav-item"><a href="Safety.html" class="nav-link">الأمن والسلامة</a></li>
+                        <li class="nav-item"><a href="Contact.html" class="nav-link">تواصل معنا</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Slider with Bootstrap Carousel -->
+        <div id="heroSlider" class="carousel slide hero-slider" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="2"></button>
+            </div>
+            
+            <div class="carousel-inner">
+                <!-- Slide 1 -->
+                <div class="carousel-item active" style="background-image: url('./Assets/obra-civil-y-edificacion.jpg')">   
+                    <div class="carousel-caption">
+                        <h5 data-aos="fade-down">دقة التخطيط للمقاولات</h5>
+                        <h1 data-aos="fade-up">دقة في التنفيذ…<span>التزام في الجودة</span></h1>
+                        <div data-aos="fade-up" data-aos-delay="200">
+                            <a href="Contact.html" class="btn btn-primary btn-lg rounded-pill px-5">تواصل معنا</a>
+                            <a href="Projects.html" class="btn btn-outline-light btn-lg rounded-pill px-5 me-2">أعمالنا</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slide 2 -->
+                <div class="carousel-item" style="background-image: url('./Assets/construction-site-build-construction-work-159306.webp')">
+                    <div class="carousel-caption">
+                        <h5 data-aos="fade-down">خبرة 20 عام في العطاء</h5>
+                        <h1 data-aos="fade-up">نبني اليوم…<span>للغد الأفضل</span></h1>
+                        <div data-aos="fade-up" data-aos-delay="200">
+                            <a href="#projects" class="btn btn-primary btn-lg rounded-pill px-5">مشاريعنا</a>
+                            <a href="aboutUs.html" class="btn btn-outline-light btn-lg rounded-pill px-5 me-2">من نحن</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slide 3 -->
+                <div class="carousel-item" style="background-image: url('./Assets/empresas-obra-civil-madrid-espana.jpg')">
+                    <div class="carousel-caption">
+                        <h5 data-aos="fade-down">دقة التخطيط للمقاولات</h5>
+                        <h1 data-aos="fade-up">جودة وسلامة…<span>بمعايير عالمية</span></h1>
+                        <div data-aos="fade-up" data-aos-delay="200">
+                            <a href="Certificates.html#Certificates" class="btn btn-primary btn-lg rounded-pill px-5">اعتماداتنا</a>
+                            <a href="Contact.html" class="btn btn-outline-light btn-lg rounded-pill px-5 me-2">اتصل بنا</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- About section (مخفي حالياً) -->
+        <!-- <section class="py-5 about-section">
+            <div class="container">
+                <div class="about-summary" data-aos="fade-up">
+                    <div class="row align-items-center g-4">
+                        <div class="col-lg-8">
+                            <h3 class="h2 mb-3">من نحن</h3>
+                            <p class="lead">مؤسسة دقة التخطيط للمقاولات العامة، خبرة تمتد لأكثر من 20 عاماً في تنفيذ المشاريع الكبرى. مصنفة درجة أولى ومعتمدون من الجهات الحكومية، نقدم حلولاً متكاملة في البناء والتشييد وفق أعلى معايير الجودة والسلامة.</p>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="highlight-item mb-3" data-aos="fade-left" data-aos-delay="100">
+                                <i class="bi bi-calendar3"></i>
+                                <span>خبرة 20 عام</span>
+                            </div>
+                            <div class="highlight-item mb-3" data-aos="fade-left" data-aos-delay="200">
+                                <i class="bi bi-award"></i>
+                                <span>مصنفة درجة أولى</span>
+                            </div>
+                            <div class="highlight-item" data-aos="fade-left" data-aos-delay="300">
+                                <i class="bi bi-shield-check"></i>
+                                <span>معتمدين حكوميًا</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+       
+        <!-- Services -->
+        <section class="py-5 bg-light services-section">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <div class="title-accent mx-auto"></div>
+                    <h2 class="display-5 fw-bold" data-aos="fade-down">خداماتنا</h2>
+                    <p class="lead text-muted" data-aos="fade-down" data-aos-delay="100">نقدم مجموعة متكاملة من الخدمات الهندسية والإنشائية</p>
+                </div>
+                
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4" data-aos="flip-right" data-aos-delay="100">
+                        <div class="service-card">
+                            <div class="service-icon"><i class="bi bi-building"></i></div>
+                            <h3 class="h4">البناء والتشييد</h3>
+                            <p class="text-muted">تنفيذ المباني السكنية والتجارية بأعلى جودة</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4" data-aos="flip-right" data-aos-delay="200">
+                        <div class="service-card">
+                            <div class="service-icon"><i class="bi bi-signpost"></i></div>
+                            <h3 class="h4">البنية التحتية</h3>
+                            <p class="text-muted">شبكات المياه والصرف الصحي والطرق</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4" data-aos="flip-right" data-aos-delay="300">
+                        <div class="service-card">
+                            <div class="service-icon"><i class="bi bi-kanban"></i></div>
+                            <h3 class="h4">إدارة المشاريع</h3>
+                            <p class="text-muted">إدارة احترافية للمشاريع من البداية إلى التسليم</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4" data-aos="flip-right" data-aos-delay="400">
+                        <div class="service-card">
+                            <div class="service-icon"><i class="bi bi-hammer"></i></div>
+                            <h3 class="h4">الترميم والصيانة</h3>
+                            <p class="text-muted">ترميم المباني </p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4" data-aos="flip-right" data-aos-delay="500">
+                        <div class="service-card">
+                            <div class="service-icon"><i class="bi bi-gear-wide-connected"></i></div>
+                            <h3 class="h4">الإنشاءات الصناعية</h3>
+                            <p class="text-muted">مصانع ومستودعات وهناجر</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4" data-aos="flip-right" data-aos-delay="600">
+                        <div class="service-card">
+                            <div class="service-icon"><i class="bi bi-tree"></i></div>
+                            <h3 class="h4">الخدمات البيئية</h3>
+                            <p class="text-muted">حلول مستدامة وصديقة للبيئة</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats -->
+        <section class="stats-section py-5">
+            <div class="container">
+                <div class="row g-4 text-center">
+                    <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="stat-number">+20</div>
+                        <div class="stat-label">سنة خبرة</div>
+                    </div>
+                    <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="stat-number">+150</div>
+                        <div class="stat-label">مشروع منجز</div>
+                    </div>
+                    <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="stat-number">+50</div>
+                        <div class="stat-label">عميل دائم</div>
+                    </div>
+                    <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">التزام بالجودة</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Clients & Partners -->
+        <section class="py-5 clients-section">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <div class="title-accent mx-auto"></div>
+                    <h2 class="display-5 fw-bold" data-aos="fade-down">العملاء والشركاء</h2>
+                    <p class="lead text-muted" data-aos="fade-down" data-aos-delay="100">نفتخر بثقة كبرى الجهات الحكومية والخاصة</p>
+                </div>
+                
+                <div class="clients-grid">
+                    <div class="row g-4 align-items-center justify-content-center">
+                        <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="100">
+                            <div class="client-item">
+                                <img src="./Assets/البكيرية.png" alt="البكيرية" class="client-img" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="150">
+                            <div class="client-item">
+                                <img src="./Assets/البدائع.png" alt="البدائع" class="client-img" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="200">
+                            <div class="client-item">
+                                <img src="./Assets/Saudi-Ministry-Islamic-01-1.png" alt="وزارة الشئون الإسلامية" class="client-img" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="250">
+                            <div class="client-item">
+                                <img src="./Assets/وزاره التعليم.png" alt="وزارة التعليم" class="client-img" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="300">
+                            <div class="client-item">
+                                <img src="./Assets/عقلة الصقور.png" alt="عقلة الصقور" class="client-img" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="350">
+                            <div class="client-item">
+                                <img src="./Assets/الفواره.png" alt="الفواره" class="client-img" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="100">
+                            <div class="client-item">
+                                <img src="./Assets/Ministry of Municipalities & Housing_1.png" alt="Ministry of Municipalities" class="client-img" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="150">
+                            <div class="client-item">
+                                <img src="./Assets/Othaim-01.png" alt="Othaim" class="client-img" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="200">
+                            <div class="client-item">
+                                <img src="./Assets/National Water Company Saudi Arabia-01.png" alt="National Water Company" class="client-img" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="250">
+                            <div class="client-item">
+                                <img src="./Assets/SERA.png" alt="SERA" class="client-img" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="300">
+                            <div class="client-item">
+                                <img src="./Assets/الرس.png" alt="الرس" class="client-img" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="350">
+                            <div class="client-item">
+                                <img src="./Assets/Qassim Municipality.png" alt="Qassim Municipality" class="client-img" loading="lazy">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="py-5" id="projects">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <div class="title-accent mx-auto"></div>
+                    <h2 class="display-5 fw-bold" data-aos="fade-down">مشاريع مختارة</h2>
+                    <p class="lead text-muted" data-aos="fade-down" data-aos-delay="100">نماذج من أعمالنا التي نفتخر بها</p>
+                </div>
+                
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="project-card">
+                            <div class="project-img" style="background-image: url('./Assets/WhatsApp\ Image\ 2026-02-14\ at\ 2.56.23\ PM\ \(2\).jpeg');" loading="lazy"></div>
+                            <div class="project-info">
+                                <h4 class="h5">مشروع بوليفارد اليوسفية</h4>
+                                <p class="text-muted"><i class="bi bi-geo-alt text-primary"></i> البكيرية</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                        <div class="project-card">
+                            <div class="project-img" style="background-image: url('./Assets/5.jpg.jpeg');" loading="lazy"></div>
+                            <div class="project-info">
+                                <h4 class="h5">مدرسة نموذج 18/2</h4>
+                                <p class="text-muted"><i class="bi bi-geo-alt text-primary"></i> البدائع</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                        <div class="project-card">
+                            <div class="project-img" style="background-image: url('./Assets/DSC00603\ copy.jpg.jpeg');" loading="lazy"></div>
+                            <div class="project-info">
+                                <h4 class="h5">مشروع صيانة مضمار وحدائق</h4>
+                                <p class="text-muted"><i class="bi bi-geo-alt text-primary"></i> البدائع</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates -->
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <div class="title-accent mx-auto"></div>
+                    <h2 class="display-5 fw-bold" data-aos="fade-down">شهادات واعتمادات</h2>
+                    <p class="lead text-muted" data-aos="fade-down" data-aos-delay="100">ثقة الجهات الرسمية والخاصة</p>
+                </div>
+                
+                <div class="certificates">
+                    <div class="row g-4 align-items-center justify-content-center">
+                        <div class="col-6 col-md-2" data-aos="zoom-in" data-aos-delay="100">
+                            <div class="cert-item"><i class="bi bi-patch-check"></i><br>ISO 9001</div>
+                        </div>
+                        <div class="col-6 col-md-2" data-aos="zoom-in" data-aos-delay="200">
+                            <div class="cert-item"><i class="bi bi-award"></i><br>تصنيف أول</div>
+                        </div>
+                        <div class="col-6 col-md-2" data-aos="zoom-in" data-aos-delay="300">
+                            <div class="cert-item"><i class="bi bi-trophy"></i><br>أمانة القصيم</div>
+                        </div>
+                        <div class="col-6 col-md-2" data-aos="zoom-in" data-aos-delay="400">
+                            <div class="cert-item"><i class="bi bi-building"></i><br>وزارة الإسكان</div>
+                        </div>
+                        <div class="col-6 col-md-2" data-aos="zoom-in" data-aos-delay="500">
+                            <div class="cert-item"><i class="bi bi-shield"></i><br>السلامة المهنية</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4" data-aos="fade-left" data-aos-delay="100">
+                    <img src="./Assets/logo1.png" alt="دقة التخطيط" style="height: 60px; margin-bottom: 1rem;">
+                    <h3 class="h5 text-white mb-3">دقة التخطيط</h3>
+                    <p class="small">دقة في التنفيذ والتزام بالجودة</p>
+                </div>
+                <div class="col-lg-4" data-aos="fade-left" data-aos-delay="200">
+                    <h3 class="h5 text-white mb-3">روابط سريعة</h3>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html" class="text-white-50">الرئيسية</a></li>
+                        <li class="mb-2"><a href="aboutUs.html" class="text-white-50">من نحن</a></li>
+                        <li class="mb-2"><a href="Services.html" class="text-white-50">خدماتنا</a></li>
+                        <li class="mb-2"><a href="Projects.html" class="text-white-50">المشاريع</a></li>
+                        <li class="mb-2"><a href="Contact.html" class="text-white-50">تواصل معنا</a></li>
+                    </ul>
+                </div>
+               
+
+                 <div class="col-lg-4" data-aos="fade-left" data-aos-delay="300">
+                    <h3 class="h5 text-white mb-3">معلومات الاتصال</h3>
+                    <p class="small mb-2"><i class="bi bi-geo-alt"></i> القصيم – البكيرية - المملكة العربية السعودية</p>
+                    <p class="small mb-2"><i class="bi bi-telephone"></i>9446 517 050</p>
+                    <p class="small mb-2"><i class="bi bi-telephone"></i>7084 629 050</p>
+                    <p class="small mb-2"><i class="bi bi-telephone"></i>5115 948 050</p>
+                    <p class="small mb-2"><i class="bi bi-envelope"></i> info@deqataltakhtit.com</p>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <div class="text-center small text-white-50">
+                © جميع الحقوق محفوظة دقة التخطيط للمقاولات 2026
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+    </script>
+</body>
+</html>

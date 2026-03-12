@@ -1,0 +1,609 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Tajawal', sans-serif;
+    background-color: #f9fafb;
+    color: #1e293b;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+:root {
+    --primary: #b8860b;
+    --primary-dark: #9e7409;
+    --primary-rgb: 184, 134, 11;
+    --dark-blue: #0b1a2e;
+    --dark-blue-light: #1e3a5f;
+    --gray-light: #f8fafc;
+    --gray-border: #f1f5f9;
+    --text-dark: #1e293b;
+    --text-muted: #6b7280;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+/* ===== Navbar Styles ===== */
+.navbar {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    min-height: 12vh;
+    background-color: white;
+}
+
+.navbar-brand {
+    padding: 0;
+    max-width: 70%;
+}
+
+.navbar-brand .d-flex {
+    gap: 10px;
+}
+
+.logo-img {
+    height: 60px;
+    width: auto;
+}
+
+.logo-text {
+    line-height: 1.3;
+}
+
+.main-title {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--dark-blue);
+}
+
+.sub-title {
+    font-size: 0.9rem;
+    color: var(--primary);
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.nav-link {
+    font-weight: 500;
+    font-size: 1rem;
+    padding: 0.5rem 1rem !important;
+    position: relative;
+    color: var(--text-dark);
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 50%;
+    transform: translateX(50%);
+    width: 0;
+    height: 2px;
+    background-color: var(--primary);
+    transition: width 0.3s;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 80%;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--primary) !important;
+}
+
+/* Navbar Mobile */
+@media (max-width: 991px) {
+    .navbar-collapse {
+        background-color: white;
+        padding: 1rem;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        margin-top: 1rem;
+    }
+    
+    .navbar-nav {
+        text-align: center;
+    }
+    
+    .nav-link {
+        padding: 0.75rem !important;
+        border-bottom: 1px solid var(--gray-border);
+    }
+    
+    .nav-link::after {
+        display: none;
+    }
+    
+    .nav-item:last-child .nav-link {
+        border-bottom: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo-img {
+        height: 45px;
+    }
+    
+    .main-title {
+        font-size: 1.2rem;
+    }
+    
+    .sub-title {
+        font-size: 0.8rem;
+    }
+}
+
+/* ===== Page Header ===== */
+.page-header {
+    background: linear-gradient(135deg, var(--dark-blue) 0%, var(--dark-blue-light) 100%);
+    color: white;
+    padding: 4rem 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.page-header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('../Assets/empresas-obra-civil-madrid-espana.jpg') center/cover no-repeat;
+    opacity: 0.1;
+    z-index: 0;
+}
+
+.page-header .container {
+    position: relative;
+    z-index: 2;
+}
+
+.page-header h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+}
+
+.page-header p {
+    font-size: 1.2rem;
+    color: #e2e8f0;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* ===== Section General ===== */
+.section {
+    padding: 5rem 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.section-title h2 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--dark-blue);
+    margin-bottom: 1rem;
+}
+
+.section-title p {
+    color: var(--text-muted);
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 1.2rem;
+}
+
+.title-accent {
+    width: 80px;
+    height: 4px;
+    background: var(--primary);
+    margin: 0 auto 1.5rem;
+}
+
+/* ===== Introduction ===== */
+.intro-box {
+    background: white;
+    border-radius: 40px;
+    padding: 3rem;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto 3rem;
+}
+
+.intro-box p {
+    font-size: 1.3rem;
+    line-height: 2;
+    color: #334155;
+}
+
+.intro-box strong {
+    color: var(--primary);
+}
+
+/* ===== Certificate Cards ===== */
+.certificate-card {
+    background: white;
+    border-radius: 30px;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+    transition: all 0.3s;
+    border: 1px solid var(--gray-border);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.certificate-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(90deg, var(--primary), #eab308, var(--primary));
+}
+
+.certificate-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 30px 40px rgba(var(--primary-rgb), 0.15);
+    border-color: var(--primary);
+}
+
+.certificate-icon {
+    width: 100px;
+    height: 100px;
+    background: #fef3e2;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    transition: all 0.3s;
+}
+
+.certificate-card:hover .certificate-icon {
+    background: var(--primary);
+}
+
+.certificate-icon i {
+    font-size: 3.5rem;
+    color: var(--primary);
+    transition: all 0.3s;
+}
+
+.certificate-card:hover .certificate-icon i {
+    color: white;
+}
+
+.certificate-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: var(--dark-blue);
+}
+
+.certificate-issuer {
+    color: var(--primary);
+    font-weight: 600;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+
+.certificate-date {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+}
+
+.certificate-badge {
+    display: inline-block;
+    padding: 0.5rem 1.5rem;
+    background: #fef3e2;
+    color: var(--primary);
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border: 1px solid var(--primary);
+    cursor: pointer;
+    transition: all 0.3s;
+    text-decoration: none;
+    margin-top: auto;
+}
+
+.certificate-badge:hover {
+    background: var(--primary);
+    color: white;
+}
+
+/* ===== Accreditation Bodies ===== */
+.accreditation-section {
+    background: linear-gradient(135deg, #f8fafc, #f1f5f9);
+}
+
+.body-item {
+    background: white;
+    padding: 2rem;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+    transition: all 0.3s;
+    border: 1px solid #e2e8f0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.body-item:hover {
+    transform: scale(1.05);
+    border-color: var(--primary);
+}
+
+.body-item i {
+    font-size: 4rem;
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+.body-item h4 {
+    font-size: 1.2rem;
+    color: var(--dark-blue);
+}
+
+/* ===== Footer ===== */
+footer {
+    background-color: var(--dark-blue);
+    color: #cbd5e1;
+}
+
+footer a {
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+footer a:hover {
+    color: var(--primary);
+    padding-right: 5px;
+}
+
+footer i {
+    color: var(--primary);
+    margin-left: 0.5rem;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 1200px) {
+    .container {
+        width: 95%;
+    }
+}
+
+@media (max-width: 992px) {
+    .page-header h1 {
+        font-size: 2.8rem;
+    }
+    
+    .page-header p {
+        font-size: 1.1rem;
+    }
+    
+    .section-title h2 {
+        font-size: 2.2rem;
+    }
+    
+    .intro-box {
+        padding: 2rem;
+    }
+    
+    .intro-box p {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .page-header {
+        padding: 3rem 0;
+    }
+    
+    .page-header h1 {
+        font-size: 2.2rem;
+    }
+    
+    .page-header p {
+        font-size: 1rem;
+    }
+    
+    .section {
+        padding: 3rem 0;
+    }
+    
+    .section-title h2 {
+        font-size: 2rem;
+    }
+    
+    .section-title p {
+        font-size: 1rem;
+    }
+    
+    .intro-box {
+        padding: 1.5rem;
+    }
+    
+    .intro-box p {
+        font-size: 1rem;
+    }
+    
+    .certificate-card {
+        padding: 1.5rem;
+    }
+    
+    .certificate-icon {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .certificate-icon i {
+        font-size: 2.8rem;
+    }
+    
+    .certificate-card h3 {
+        font-size: 1.3rem;
+    }
+    
+    .body-item {
+        padding: 1.5rem;
+    }
+    
+    .body-item i {
+        font-size: 3rem;
+    }
+    
+    .body-item h4 {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .page-header h1 {
+        font-size: 2rem;
+    }
+    
+    .section-title h2 {
+        font-size: 1.8rem;
+    }
+    
+    .intro-box {
+        padding: 1.2rem;
+    }
+    
+    .intro-box p {
+        font-size: 0.95rem;
+    }
+    
+    .certificate-card {
+        padding: 1.2rem;
+    }
+    
+    .certificate-icon {
+        width: 70px;
+        height: 70px;
+    }
+    
+    .certificate-icon i {
+        font-size: 2.5rem;
+    }
+    
+    .certificate-card h3 {
+        font-size: 1.2rem;
+    }
+    
+    .certificate-issuer {
+        font-size: 0.9rem;
+    }
+    
+    .certificate-date {
+        font-size: 0.8rem;
+    }
+    
+    .certificate-badge {
+        padding: 0.4rem 1rem;
+        font-size: 0.8rem;
+    }
+    
+    .body-item {
+        padding: 1rem;
+    }
+    
+    .body-item i {
+        font-size: 2.5rem;
+    }
+    
+    .body-item h4 {
+        font-size: 0.9rem;
+    }
+    
+    footer {
+        text-align: center;
+    }
+    
+    footer .row > div {
+        margin-bottom: 1.5rem;
+    }
+    
+    footer .row > div:last-child {
+        margin-bottom: 0;
+    }
+}
+
+@media (max-width: 400px) {
+    .page-header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .certificate-icon {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .certificate-icon i {
+        font-size: 2rem;
+    }
+    
+    footer h3 {
+        font-size: 1.1rem;
+    }
+    
+    footer p, footer a {
+        font-size: 0.8rem;
+    }
+}
+
+/* Touch Devices */
+@media (hover: none) and (pointer: coarse) {
+    .certificate-card:hover {
+        transform: none;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+        border-color: var(--gray-border);
+    }
+    
+    .certificate-card:active {
+        transform: translateY(-5px);
+        box-shadow: 0 30px 40px rgba(var(--primary-rgb), 0.15);
+        border-color: var(--primary);
+    }
+    
+    .certificate-card:active .certificate-icon {
+        background: var(--primary);
+    }
+    
+    .certificate-card:active .certificate-icon i {
+        color: white;
+    }
+    
+    .body-item:hover {
+        transform: none;
+        border-color: #e2e8f0;
+    }
+    
+    .body-item:active {
+        transform: scale(1.03);
+        border-color: var(--primary);
+    }
+}

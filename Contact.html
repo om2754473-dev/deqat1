@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا - دقة التخطيط للمقاولات</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Leaflet for maps -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./CSS/contactStyle.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar navbar-expand-lg bg-white py-3">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <div class="d-flex align-items-center">
+                        <img src="./Assets/logo1.png" alt="دقة التخطيط" class="logo-img ms-2" loading="lazy">
+                        <div class="logo-text">
+                            <div class="main-title">دقة التخطيط</div>
+                            <div class="sub-title">للمقاولات العامة</div>
+                        </div>
+                    </div>
+                </a>
+                
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a href="index.html" class="nav-link">الرئيسية</a></li>
+                        <li class="nav-item"><a href="aboutUs.html" class="nav-link">من نحن</a></li>
+                        <li class="nav-item"><a href="Services.html" class="nav-link">خداماتنا</a></li>
+                        <li class="nav-item"><a href="Projects.html" class="nav-link">أعمالنا</a></li>
+                        <li class="nav-item"><a href="Certificates.html" class="nav-link">الشهادات</a></li>
+                        <li class="nav-item"><a href="Safety.html" class="nav-link">الأمن والسلامة</a></li>
+                        <li class="nav-item"><a href="Contact.html" class="nav-link active">تواصل معنا</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1 data-aos="fade-down">تواصل معنا</h1>
+                <p data-aos="fade-down" data-aos-delay="100">نحن هنا لخدمتك والإجابة على جميع استفساراتك</p>
+            </div>
+        </section>
+
+        <!-- Contact Info Cards -->
+        <section class="section" style="padding-bottom: 2rem;">
+            <div class="container">
+                <div class="row g-4">
+                    <!-- العنوان -->
+                    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <h3>العنوان</h3>
+                            <p class="arabic-text">القصيم – البكيرية<br>طريق الملك عبدالله</p>
+                        </div>
+                    </div>
+
+                    <!-- الهاتف -->
+                    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <h3>الهاتف</h3>
+                            <p>9446 517 050<br>5115 948 050<br>7084 629 050</p>
+                        </div>
+                    </div>
+
+                    <!-- البريد الإلكتروني -->
+                    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <h3>البريد الإلكتروني</h3>
+                            <p>info@deqataltakhtit.com</p>
+                        </div>
+                    </div>
+
+                    <!-- الموقع الإلكتروني -->
+                    <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                            <h3>الموقع الإلكتروني</h3>
+                            <p>www.deqataltakhtit.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form and Map -->
+        <section class="section" style="padding-top: 0;">
+            <div class="container">
+                <div class="row g-4">
+                    <!-- Contact Form -->
+                    <div class="col-lg-7" data-aos="fade-left">
+                        <div class="contact-form">
+                            <h3>أرسل لنا رسالة</h3>
+                            <form action="https://formsubmit.co/info@deqataltakhtit.com" method="POST" id="contactForm">
+                                <!-- FormSubmit Config -->
+                                <input type="hidden" name="_next" value="https://yourwebsite.com/thanks.html">
+                                <input type="hidden" name="_subject" value="رسالة جديدة من موقع دقة التخطيط">
+                                <input type="hidden" name="_captcha" value="false">
+                                <input type="hidden" name="_template" value="table">
+                                
+                                <div class="form-group">
+                                    <label for="name">الاسم الكامل</label>
+                                    <input type="text" id="name" name="الاسم" placeholder="أدخل اسمك الكامل" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">رقم الهاتف</label>
+                                    <input type="tel" id="phone" name="الهاتف" placeholder="05xxxxxxxx" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">البريد الإلكتروني</label>
+                                    <input type="email" id="email" name="البريد_الإلكتروني" placeholder="example@domain.com" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="message">الرسالة</label>
+                                    <textarea id="message" name="الرسالة" placeholder="اكتب رسالتك هنا..." required></textarea>
+                                </div>
+                                <button type="submit" class="submit-btn">
+                                    <i class="fas fa-paper-plane"></i> إرسال الرسالة
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Map -->
+                    <div class="col-lg-5" data-aos="fade-right" data-aos-delay="200">
+                        <div class="map-container">
+                            <h3>موقعنا</h3>
+                            <div id="map"></div>
+                            <div class="map-link mt-3 text-center">
+                                <a href="https://maps.app.goo.gl/TxREJnTcvrxjT1U97" target="_blank" class="btn btn-outline-primary">
+                                    <i class="fas fa-directions"></i> افتح الموقع على خرائط جوجل
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Business Hours -->
+        <section class="section" style="padding-top: 0;">
+            <div class="container">
+                <div class="hours-section" data-aos="zoom-in">
+                    <div class="section-title">
+                        <div class="title-accent mx-auto"></div>
+                        <h2>ساعات العمل</h2>
+                        <p>نستقبلكم في الأوقات التالية</p>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                            <div class="hours-item">
+                                <i class="fas fa-sun"></i>
+                                <h4>السبت - الخميس</h4>
+                                <p>9:00 صباحاً - 5:00 مساءً</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+                            <div class="hours-item">
+                                <i class="fas fa-calendar-week"></i>
+                                <h4>الجمعة</h4>
+                                <p>إجازة أسبوعية</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="section faq-section">
+            <div class="container">
+                <div class="section-title" data-aos="fade-down">
+                    <div class="title-accent mx-auto"></div>
+                    <h2>الأسئلة الشائعة</h2>
+                    <p>إجابات لأكثر الأسئلة تكراراً</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+                        <div class="faq-item">
+                            <i class="fas fa-clock"></i>
+                            <h4>كم مدة تنفيذ المشروع؟</h4>
+                            <p>تختلف المدة حسب حجم المشروع وتعقيداته، ولكننا نلتزم بالجدول الزمني المتفق عليه بدقة.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+                        <div class="faq-item">
+                            <i class="fas fa-file-contract"></i>
+                            <h4>هل توفرون عقود رسمية؟</h4>
+                            <p>نعم، جميع مشاريعنا موثقة بعقود رسمية معتمدة من الجهات المختصة.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+                        <div class="faq-item">
+                            <i class="fas fa-calculator"></i>
+                            <h4>كيف أحصل على عرض سعر؟</h4>
+                            <p>يمكنك التواصل معنا عبر النموذج أعلاه أو الاتصال بنا وسنرسل لك عرض سعر مفصل.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6" data-aos="fade-up" data-aos-delay="400">
+                        <div class="faq-item">
+                            <i class="fas fa-hard-hat"></i>
+                            <h4>هل تقدمون ضمانات على الأعمال؟</h4>
+                            <p>نعم، نقدم ضمانات على جميع أعمالنا تصل إلى 10 سنوات على بعض المشاريع.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Social Media -->
+        <section class="section" style="padding: 3rem 0;">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="100">
+                <div class="contact-card social-card">
+                    <div class="contact-icon social-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>واتساب</h3>
+                    <a href="https://wa.me/966505179446" target="_blank" class="whatsapp-number">9446 517 050</a>
+                </div>
+            </div>
+                    <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="contact-card social-card">
+                            <div class="contact-icon social-icon">
+                                <i class="fab fa-twitter"></i>
+                            </div>
+                            <h3>تويتر</h3>
+                            <p>@deqataltakhtit</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="contact-card social-card">
+                            <div class="contact-icon social-icon">
+                                <i class="fab fa-linkedin"></i>
+                            </div>
+                            <h3>لينكد إن</h3>
+                            <p>Deqat AlTakhtit</p>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="contact-card social-card">
+                            <div class="contact-icon social-icon">
+                                <i class="fab fa-instagram"></i>
+                            </div>
+                            <h3>انستغرام</h3>
+                            <p>@deqataltakhtit</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4" data-aos="fade-left" data-aos-delay="100">
+                    <img src="./Assets/logo1.png" alt="دقة التخطيط" style="height: 60px; margin-bottom: 1rem;">
+                    <h3 class="h5 text-white mb-3">دقة التخطيط</h3>
+                    <p class="small">دقة في التنفيذ والتزام بالجودة</p>
+                </div>
+                <div class="col-lg-4" data-aos="fade-left" data-aos-delay="200">
+                    <h3 class="h5 text-white mb-3">روابط سريعة</h3>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html" class="text-white-50">الرئيسية</a></li>
+                        <li class="mb-2"><a href="aboutUs.html" class="text-white-50">من نحن</a></li>
+                        <li class="mb-2"><a href="Services.html" class="text-white-50">خدماتنا</a></li>
+                        <li class="mb-2"><a href="Projects.html" class="text-white-50">المشاريع</a></li>
+                       <li class="mb-2"><a href="Contact.html" class="text-white-50">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4" data-aos="fade-left" data-aos-delay="300">
+                    <h3 class="h5 text-white mb-3">معلومات الاتصال</h3>
+                    <p class="small mb-2"><i class="bi bi-geo-alt"></i> القصيم – البكيرية - المملكة العربية السعودية</p>
+                    <p class="small mb-2"><i class="bi bi-telephone"></i> 050 629 7084</p>
+                    <p class="small mb-2"><i class="bi bi-telephone"></i> 050 517 9446</p>
+                    <p class="small mb-2"><i class="bi bi-telephone"></i> 050 948 5115</p>
+                    <p class="small mb-2"><i class="bi bi-envelope"></i> info@deqataltakhtit.com</p>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <div class="text-center small text-white-50">
+                © جميع الحقوق محفوظة دقة التخطيط للمقاولات 2026
+            </div>
+        </div>
+    </footer>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+
+        // Initialize map
+        const map = L.map('map').setView([26.1598, 43.6023], 15);
+
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '© OpenStreetMap contributors'
+        }).addTo(map);
+
+        L.marker([26.1598, 43.6023]).addTo(map)
+            .bindPopup('مؤسسة دقة التخطيط<br>القصيم - البكيرية<br>طريق الملك عبدالله')
+            .openPopup();
+    </script>
+</body>
+</html>
